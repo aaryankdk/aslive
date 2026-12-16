@@ -156,7 +156,7 @@ ASLive/
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/ASLive.git
+git clone https://github.com/aaryankdk/aslive.git
 cd ASLive
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
