@@ -61,7 +61,7 @@ Video frames ──► MediaPipe Holistic ──► 147 features × 30 frames �
 ## Model Architecture
 
 <p align="center">
-  <img src="assets/architecture.png" alt="Architecture of the Spatio-Temporal 1D-CNN" width="100%">
+  <img src="architecture.png" alt="Architecture of the Spatio-Temporal 1D-CNN" width="100%">
   <br>
   <em>Figure 1: Spatial embedding across the 147 landmark features, temporal modelling across the 30-frame window, global average pooling, and a dropout-regularized classification head.</em>
 </p>
@@ -98,13 +98,13 @@ The first baseline, without batch normalization or dropout, plateaued at about 2
 | Refined, **SGD** | ~66% | ~62% | ~97–98% | ~1.2 |
 
 <p align="center">
-  <img src="assets/training_curves.png" alt="Training loss, training/validation accuracy, and validation AUC over 200 epochs (Adam)" width="100%">
+  <img src="training_curves.png" alt="Training loss, training/validation accuracy, and validation AUC over 200 epochs (Adam)" width="100%">
   <br>
   <em>Figure 2: Training loss, training/validation accuracy, and validation AUC of the refined model trained with Adam over 200 epochs.</em>
 </p>
 
 <p align="center">
-  <img src="assets/confusion_matrix.png" alt="Focused confusion matrix across 92 active classes" width="60%">
+  <img src="confusion_matrix.png" alt="Focused confusion matrix across 92 active classes" width="60%">
   <br>
   <em>Figure 3: Focused confusion matrix (recall) across the 92 classes that received at least one prediction during validation.</em>
 </p>
